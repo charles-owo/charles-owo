@@ -8,6 +8,7 @@ I build data platforms: ingestion pipelines, warehouses and the APIs on top of t
 - Working through ML from first principles in NumPy
 
 **Stack**
+
 Python · Polars · DuckDB · MongoDB · SQL
 
 **Projects here**
@@ -18,4 +19,5 @@ Python · Polars · DuckDB · MongoDB · SQL
 - [SQL questions](https://github.com/charles-owo/sql_questions): worked solutions to StrataScratch SQL problems
 
 **Elsewhere**
+
 X: [@charlesowo445](https://x.com/charlesowo445)
